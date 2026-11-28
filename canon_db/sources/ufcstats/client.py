@@ -1,8 +1,9 @@
 """UFC Stats' HTTP client: the shared Fetcher (canon_db.http) plus its proof-of-work wall solver.
 
 UFC Stats gates every page behind a one-time hashcash "checking your browser"
-challenge: it embeds a nonce and a difficulty, and expects a proof of work (an n
-such that sha256("nonce:n") starts with that many hex zeros) POSTed to /__c, after
+challenge: it embeds a nonce and a difficulty (the zeros written out, or `new Array(N+1)`
+making them), and expects a proof of work (an n such that sha256("nonce:n") starts with those
+zeros) POSTed to /__c, after
 which it sets a session cookie that unlocks normal browsing. `Fetcher.get` detects
 the challenge on any response and re-solves it, so a mid-run cookie expiry
 self-heals.
@@ -18,7 +19,7 @@ import requests
 
 from canon_db import http
 
-BASE = "http://ufcstats.com"
+BASE = "https://www.ufcstats.com"  # http://ufcstats.com redirects here, and a redirected POST turns GET
 EVENTS_LIST_URL = f"{BASE}/statistics/events/completed?page=all"
 # The UFC's own rankings (both lists, Media and Meta) and a string every real copy has; saved
 # to raw/rankings/ as they change, not loaded yet.
@@ -27,7 +28,8 @@ RANKINGS = ("https://www.ufc.com/rankings", "Pound-for-Pound")
 CHALLENGE_MARKER = "Checking your browser"
 CHALLENGE_URL = f"{BASE}/__c"
 NONCE_RE = re.compile(r'nonce="([0-9a-f]+)"')
-DIFFICULTY_RE = re.compile(r"Array\((\d+)\+1\)")  # new Array(N+1).join('0') -> N zeros
+TARGET_RE = re.compile(r'target="(0+)"')  # the zeros, written out
+DIFFICULTY_RE = re.compile(r"Array\((\d+)\+1\)")  # or new Array(N+1).join('0') -> N zeros
 
 log = logging.getLogger("fetcher")
 
@@ -47,13 +49,13 @@ class Fetcher(http.Fetcher):
     def _solve_wall(self, html: str) -> bool:
         """Clear the hashcash challenge for this session (a few hundred hashes)."""
         m_nonce = NONCE_RE.search(html)
-        m_diff = DIFFICULTY_RE.search(html)
-        if not (m_nonce and m_diff):
+        m_target, m_diff = TARGET_RE.search(html), DIFFICULTY_RE.search(html)
+        if not (m_nonce and (m_target or m_diff)):
             log.error("Hit the browser check but couldn't read its challenge; "
                       "the site may have changed it.")
             return False
         nonce = m_nonce.group(1)
-        target = "0" * int(m_diff.group(1))
+        target = m_target.group(1) if m_target else "0" * int(m_diff.group(1))
         n = 0
         while not hashlib.sha256(f"{nonce}:{n}".encode()).hexdigest().startswith(target):
             n += 1
