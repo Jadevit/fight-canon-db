@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-11-28T22:50:12+00:00",
+  "updated_at": "2026-11-29T19:24:57+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-11-28",
-    "last_event": "CW 215 - Cage Warriors 215: Manchester",
-    "last_event_id": 61889
+    "last_event_date": "2026-11-29",
+    "last_event": "Shooto - Professional Shooto 2026 Vol. 7",
+    "last_event_id": 61933
   },
   "rows": {
-    "fighters": 180909,
-    "fighter_aliases": 213158,
+    "fighters": 180940,
+    "fighter_aliases": 213217,
     "promotions": 12441,
     "promotion_aliases": 12410,
     "merged_ids": 6,
-    "events": 61805,
-    "event_aliases": 65583,
-    "event_cards": 61800,
-    "non_pro_bouts": 2392,
-    "event_pages": 75975,
-    "fights": 374210,
-    "fight_aliases": 385798,
-    "fight_participants": 748420,
-    "round_stats": 76816,
+    "events": 61820,
+    "event_aliases": 65601,
+    "event_cards": 61815,
+    "non_pro_bouts": 2493,
+    "event_pages": 75983,
+    "fights": 374297,
+    "fight_aliases": 385885,
+    "fight_participants": 748594,
+    "round_stats": 76920,
     "smartcage_round_stats": 3548,
-    "sofascore_round_stats": 19564,
+    "sofascore_round_stats": 19668,
     "judge_scores": 111750,
     "media_scores": 116180,
-    "odds": 52106
+    "odds": 52120
   }
 }
