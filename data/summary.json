@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-02T08:34:49+00:00",
+  "updated_at": "2026-12-03T13:14:58+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-11-29",
-    "last_event": "Shooto - Professional Shooto 2026 Vol. 7",
-    "last_event_id": 61933
+    "last_event_date": "2026-12-02",
+    "last_event": "One Championship - ONE Samurai 6",
+    "last_event_id": 61975
   },
   "rows": {
-    "fighters": 180977,
-    "fighter_aliases": 213274,
+    "fighters": 180989,
+    "fighter_aliases": 213286,
     "promotions": 12451,
     "promotion_aliases": 12420,
     "merged_ids": 7,
-    "events": 61832,
-    "event_aliases": 65614,
-    "event_cards": 61827,
-    "non_pro_bouts": 2577,
-    "event_pages": 76038,
-    "fights": 374362,
-    "fight_aliases": 385951,
-    "fight_participants": 748724,
+    "events": 61839,
+    "event_aliases": 65621,
+    "event_cards": 61834,
+    "non_pro_bouts": 2616,
+    "event_pages": 76049,
+    "fights": 374378,
+    "fight_aliases": 385967,
+    "fight_participants": 748756,
     "round_stats": 76980,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19728,
     "judge_scores": 111750,
     "media_scores": 116180,
-    "odds": 52120
+    "odds": 52124
   }
 }
