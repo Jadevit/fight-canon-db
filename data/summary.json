@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-04T19:44:58+00:00",
+  "updated_at": "2026-12-05T19:31:22+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-04",
-    "last_event": "One Championship - One Friday Fights 181",
-    "last_event_id": 61985
+    "last_event_date": "2026-12-05",
+    "last_event": "UFC Fight Night: Adesanya vs. Kopylov",
+    "last_event_id": 61988
   },
   "rows": {
-    "fighters": 180992,
-    "fighter_aliases": 213296,
+    "fighters": 181010,
+    "fighter_aliases": 213349,
     "promotions": 12451,
     "promotion_aliases": 12420,
-    "merged_ids": 7,
-    "events": 61845,
-    "event_aliases": 65627,
-    "event_cards": 61840,
-    "non_pro_bouts": 2617,
-    "event_pages": 76053,
-    "fights": 374405,
-    "fight_aliases": 385994,
-    "fight_participants": 748810,
-    "round_stats": 76980,
+    "merged_ids": 9,
+    "events": 61860,
+    "event_aliases": 65645,
+    "event_cards": 61855,
+    "non_pro_bouts": 2747,
+    "event_pages": 76064,
+    "fights": 374492,
+    "fight_aliases": 386090,
+    "fight_participants": 748984,
+    "round_stats": 77034,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19728,
-    "judge_scores": 111750,
-    "media_scores": 116180,
-    "odds": 52162
+    "judge_scores": 111858,
+    "media_scores": 116254,
+    "odds": 52226
   }
 }
