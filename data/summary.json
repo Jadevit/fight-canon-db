@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-05T19:31:22+00:00",
+  "updated_at": "2026-12-06T19:26:14+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-05",
-    "last_event": "UFC Fight Night: Adesanya vs. Kopylov",
-    "last_event_id": 61988
+    "last_event_date": "2026-12-06",
+    "last_event": "Grachan - Grachan 87",
+    "last_event_id": 62028
   },
   "rows": {
-    "fighters": 181010,
-    "fighter_aliases": 213349,
-    "promotions": 12451,
-    "promotion_aliases": 12420,
+    "fighters": 181040,
+    "fighter_aliases": 213404,
+    "promotions": 12452,
+    "promotion_aliases": 12421,
     "merged_ids": 9,
-    "events": 61860,
-    "event_aliases": 65645,
-    "event_cards": 61855,
-    "non_pro_bouts": 2747,
-    "event_pages": 76064,
-    "fights": 374492,
-    "fight_aliases": 386090,
-    "fight_participants": 748984,
-    "round_stats": 77034,
+    "events": 61877,
+    "event_aliases": 65666,
+    "event_cards": 61872,
+    "non_pro_bouts": 2850,
+    "event_pages": 76071,
+    "fights": 374601,
+    "fight_aliases": 386204,
+    "fight_participants": 749202,
+    "round_stats": 77200,
     "smartcage_round_stats": 3548,
-    "sofascore_round_stats": 19728,
-    "judge_scores": 111858,
-    "media_scores": 116254,
-    "odds": 52226
+    "sofascore_round_stats": 19814,
+    "judge_scores": 111924,
+    "media_scores": 116302,
+    "odds": 52288
   }
 }
