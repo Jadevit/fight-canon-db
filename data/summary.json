@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-11T04:11:45+00:00",
+  "updated_at": "2026-12-12T04:08:18+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-09",
-    "last_event": "Crew Fight 1 - Dantas vs. Garcia",
-    "last_event_id": 62061
+    "last_event_date": "2026-12-11",
+    "last_event": "Professional Fighters League - PFL MENA 12: MMA's Most Wanted",
+    "last_event_id": 62077
   },
   "rows": {
-    "fighters": 181112,
-    "fighter_aliases": 213503,
+    "fighters": 181128,
+    "fighter_aliases": 213534,
     "promotions": 12466,
     "promotion_aliases": 12435,
-    "merged_ids": 10,
-    "events": 61906,
-    "event_aliases": 65699,
-    "event_cards": 61901,
-    "non_pro_bouts": 2992,
-    "event_pages": 76145,
-    "fights": 374759,
-    "fight_aliases": 386364,
-    "fight_participants": 749518,
-    "round_stats": 77200,
+    "merged_ids": 11,
+    "events": 61914,
+    "event_aliases": 65709,
+    "event_cards": 61909,
+    "non_pro_bouts": 3072,
+    "event_pages": 76148,
+    "fights": 374803,
+    "fight_aliases": 386408,
+    "fight_participants": 749606,
+    "round_stats": 77216,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19814,
     "judge_scores": 111978,
     "media_scores": 116302,
-    "odds": 52306
+    "odds": 52330
   }
 }
