@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-12T04:08:18+00:00",
+  "updated_at": "2026-12-13T02:45:39+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-11",
-    "last_event": "Professional Fighters League - PFL MENA 12: MMA's Most Wanted",
-    "last_event_id": 62077
+    "last_event_date": "2026-12-12",
+    "last_event": "UFC 335: Oliveira vs. Lopes",
+    "last_event_id": 62092
   },
   "rows": {
-    "fighters": 181128,
-    "fighter_aliases": 213534,
+    "fighters": 181157,
+    "fighter_aliases": 213592,
     "promotions": 12466,
     "promotion_aliases": 12435,
     "merged_ids": 11,
-    "events": 61914,
-    "event_aliases": 65709,
-    "event_cards": 61909,
-    "non_pro_bouts": 3072,
-    "event_pages": 76148,
-    "fights": 374803,
-    "fight_aliases": 386408,
-    "fight_participants": 749606,
-    "round_stats": 77216,
+    "events": 61928,
+    "event_aliases": 65726,
+    "event_cards": 61923,
+    "non_pro_bouts": 3162,
+    "event_pages": 76150,
+    "fights": 374903,
+    "fight_aliases": 386515,
+    "fight_participants": 749806,
+    "round_stats": 77312,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19814,
-    "judge_scores": 111978,
-    "media_scores": 116302,
-    "odds": 52330
+    "judge_scores": 112032,
+    "media_scores": 116360,
+    "odds": 52396
   }
 }
