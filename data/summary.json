@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-25T17:55:05+00:00",
+  "updated_at": "2026-12-26T17:05:33+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-25",
-    "last_event": "ACA 211 - Tumenov vs. Vartanyan",
-    "last_event_id": 62255
+    "last_event_date": "2026-12-26",
+    "last_event": "Deep - Osaka Impact 2026 6th Round",
+    "last_event_id": 62271
   },
   "rows": {
-    "fighters": 181376,
-    "fighter_aliases": 213904,
+    "fighters": 181389,
+    "fighter_aliases": 213924,
     "promotions": 12497,
     "promotion_aliases": 12466,
     "merged_ids": 11,
-    "events": 62049,
-    "event_aliases": 65855,
-    "event_cards": 62044,
-    "non_pro_bouts": 3876,
-    "event_pages": 76313,
-    "fights": 375555,
-    "fight_aliases": 387174,
-    "fight_participants": 751110,
-    "round_stats": 77682,
+    "events": 62057,
+    "event_aliases": 65864,
+    "event_cards": 62052,
+    "non_pro_bouts": 3937,
+    "event_pages": 76314,
+    "fights": 375598,
+    "fight_aliases": 387217,
+    "fight_participants": 751196,
+    "round_stats": 77738,
     "smartcage_round_stats": 3548,
-    "sofascore_round_stats": 20114,
+    "sofascore_round_stats": 20170,
     "judge_scores": 112122,
     "media_scores": 116448,
-    "odds": 52520
+    "odds": 52534
   }
 }
