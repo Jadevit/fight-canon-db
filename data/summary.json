@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-30T22:08:12+00:00",
+  "updated_at": "2026-12-31T18:27:42+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-30",
-    "last_event": "IFL - Indian Fight League: Mumbai vs. Chennai",
-    "last_event_id": 62308
+    "last_event_date": "2026-12-31",
+    "last_event": "Rizin FF - Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri",
+    "last_event_id": 62309
   },
   "rows": {
-    "fighters": 181440,
-    "fighter_aliases": 213985,
+    "fighters": 181451,
+    "fighter_aliases": 214006,
     "promotions": 12510,
     "promotion_aliases": 12479,
     "merged_ids": 11,
-    "events": 62076,
-    "event_aliases": 65884,
-    "event_cards": 62071,
-    "non_pro_bouts": 4038,
-    "event_pages": 76382,
-    "fights": 375719,
-    "fight_aliases": 387338,
-    "fight_participants": 751438,
-    "round_stats": 77828,
+    "events": 62080,
+    "event_aliases": 65889,
+    "event_cards": 62075,
+    "non_pro_bouts": 4093,
+    "event_pages": 76389,
+    "fights": 375746,
+    "fight_aliases": 387365,
+    "fight_participants": 751492,
+    "round_stats": 77864,
     "smartcage_round_stats": 3548,
-    "sofascore_round_stats": 20224,
+    "sofascore_round_stats": 20260,
     "judge_scores": 112122,
     "media_scores": 116448,
-    "odds": 52548
+    "odds": 52576
   }
 }
